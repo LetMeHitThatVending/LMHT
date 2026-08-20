@@ -3,7 +3,7 @@ import '../Stylesheets/styles.css'
 import '../Stylesheets/contact.css'
 
 const FORM_ENDPOINT = 'https://api.web3forms.com/submit'
-const key = 'c4b8600f-7d30-478c-94d8-d946f5542b43'
+const key = 'a9725912-1e63-47c9-a61b-fe69ccbd7920'
 const INBOX = 'Letmehitthatvending@gmail.com'
 
 const INTERESTS = [
