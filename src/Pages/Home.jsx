@@ -92,8 +92,8 @@ function Home({setPage}) {
           </details>
 
           <details className="faq">
-            <summary>Where can I get more information about the vending machines?</summary>
-            <p>Our vending machines are distributed by VapeTM and additional details can be found on their website.</p>
+            <summary>Have additional questions or interested in bringing one of our vending machines to your establishment?</summary>
+            <p>Submit an inquiry through our Contact Us page, and we’ll arrange a virtual or in-person consultation with the owner to answer your questions and discuss how we can work together.</p>
           </details>
         </div>
       </div>
