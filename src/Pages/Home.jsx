@@ -102,7 +102,7 @@ function Home({setPage}) {
         <div className="bottomBarContent">
           <div className="bottomBarItem"><a href="/about" onClick={go('about')}>About</a></div>
           <div className="bottomBarItem"><a className="navCta" href="/contact" onClick={go('contact')}>Contact Us</a></div>
-          <div className="bottomBarItem"><a href="https://www.instagram.com/aliciajd19/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+          <div className="bottomBarItem"><a href="https://www.instagram.com/lmhtvending/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
         </div>
       </div>
     </>
