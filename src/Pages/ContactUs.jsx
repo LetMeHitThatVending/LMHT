@@ -14,7 +14,7 @@ const INTERESTS = [
   },
   {
     id: 'advertising',
-    label: 'Advertise on your screens',
+    label: 'Advertise your business on our screens',
     hint: 'Your creative on machines across the city.',
   },
 ]
