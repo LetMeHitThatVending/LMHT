@@ -213,7 +213,7 @@ function ContactUs({ setPage }) {
               type="text"
               value={form.venue}
               onChange={update('venue')}
-              placeholder="Monkey Bar"
+              placeholder="Your Venue"
               aria-invalid={!!errors.venue}
             />
             {errors.venue && <p className="fieldError">{errors.venue}</p>}
