@@ -139,7 +139,7 @@ function ContactUs({ setPage }) {
     <div className="textContainer contactPage">
       <header className="contactHead">
         <h1>
-          Let's put one <span className="accent">in your room</span>
+          Let's put one <span className="accent">in your venue</span>
         </h1>
         <p className="heroSub">
           Tell us about the venue. We handle delivery, install, restocking, and
